@@ -1,0 +1,44 @@
+system:
+  name: Multi-Agent Collaboration System
+  version: 1.0.0
+  log_level: INFO
+
+agents:
+  operations:
+    enabled: true
+    name: Operations Agent
+    max_concurrent_tasks: 10
+  
+  customer_service:
+    enabled: true
+    name: Customer Service Agent
+    max_concurrent_tasks: 5
+  
+  analytics:
+    enabled: true
+    name: Analytics Agent
+    max_concurrent_tasks: 3
+  
+  scheduler:
+    enabled: true
+    name: Scheduler Agent
+    max_concurrent_tasks: 20
+  
+  marketing:
+    enabled: true
+    name: Marketing Agent
+    max_concurrent_tasks: 5
+
+communication:
+  message_timeout: 30
+  max_retries: 3
+  retry_delay: 1
+
+workflow:
+  max_instances: 100
+  execution_timeout: 300
+  cleanup_interval: 60
+
+logging:
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_path: logs/system.log
